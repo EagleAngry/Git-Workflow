@@ -2,6 +2,6 @@ let min = 5;
 let max = 25;
 
 
-for (let i = 0; i < 10; i++) {
-  console.log(i);
+for (let index = min; index < max; i++) {
+  console.log(index);
 }
